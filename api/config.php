@@ -14,8 +14,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'OPTIONS') {
 class Database {
     private $host = "localhost";
     private $db_name = "student_portal";
-    private $username = "root";
-    private $password = "";
+    private $username = "YOUR_DATABASE_USERNAME";
+    private $password = "YOUR_DATABASE_PASSWORD";
     public $conn;
 
     public function getConnection() {
