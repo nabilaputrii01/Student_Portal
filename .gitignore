@@ -1,0 +1,13 @@
+
+# Local configuration
+api/config.php
+
+# Editor settings
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
